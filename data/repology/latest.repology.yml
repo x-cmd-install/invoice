@@ -1,4 +1,26 @@
-- repo: nix_unstable
+- repo: nix_stable_25_05
+  srcname: invoice
+  visiblename: invoice
+  version: 0.1.0
+  origversion: null
+  status: newest
+  summary: Command line invoice generator
+  maintainers:
+    - 7rat13@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: invoice
+  visiblename: invoice
+  version: 0.1.0
+  origversion: null
+  status: newest
+  summary: Command line invoice generator
+  maintainers:
+    - 7rat13@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_05
   srcname: invoice
   visiblename: invoice
   version: 0.1.0
@@ -7,18 +29,6 @@
   summary: Command line invoice generator
   maintainers:
     - fallback-mnt-nix@repology
-  licenses:
-    - MIT
-- repo: aur
-  srcname: invoice-bin
-  binname: invoice-bin
-  visiblename: invoice-bin
-  version: 0.1.0
-  origversion: 0.1.0-1
-  status: newest
-  summary: Command line invoice generator
-  maintainers:
-    - fallback-mnt-aur@repology
   licenses:
     - MIT
 - repo: aur
@@ -31,6 +41,18 @@
   summary: Command line invoice generator
   maintainers:
     - fallback-mnt-aur@repology
+  licenses:
+    - MIT
+- repo: aur
+  srcname: invoice-bin
+  binname: invoice-bin
+  visiblename: invoice-bin
+  version: 0.1.0
+  origversion: 0.1.0-1
+  status: newest
+  summary: Command line invoice generator
+  maintainers:
+    - dominiquini@aur
   licenses:
     - MIT
 - repo: aur
@@ -120,29 +142,7 @@
     - 7rat13@gmail.com
   licenses:
     - MIT
-- repo: nix_stable_25_05
-  srcname: invoice
-  visiblename: invoice
-  version: 0.1.0
-  origversion: null
-  status: newest
-  summary: Command line invoice generator
-  maintainers:
-    - 7rat13@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: invoice
-  visiblename: invoice
-  version: 0.1.0
-  origversion: null
-  status: newest
-  summary: Command line invoice generator
-  maintainers:
-    - 7rat13@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_26_05
+- repo: nix_unstable
   srcname: invoice
   visiblename: invoice
   version: 0.1.0
