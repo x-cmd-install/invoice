@@ -1,36 +1,3 @@
-- repo: nix_stable_25_05
-  srcname: invoice
-  visiblename: invoice
-  version: 0.1.0
-  origversion: null
-  status: newest
-  summary: Command line invoice generator
-  maintainers:
-    - 7rat13@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: invoice
-  visiblename: invoice
-  version: 0.1.0
-  origversion: null
-  status: newest
-  summary: Command line invoice generator
-  maintainers:
-    - 7rat13@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_26_05
-  srcname: invoice
-  visiblename: invoice
-  version: 0.1.0
-  origversion: null
-  status: newest
-  summary: Command line invoice generator
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
 - repo: aur
   srcname: invoice
   binname: invoice
@@ -140,6 +107,50 @@
   summary: Command line invoice generator
   maintainers:
     - 7rat13@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: invoice
+  visiblename: invoice
+  version: 0.1.0
+  origversion: null
+  status: newest
+  summary: Command line invoice generator
+  maintainers:
+    - 7rat13@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: invoice
+  visiblename: invoice
+  version: 0.1.0
+  origversion: null
+  status: newest
+  summary: Command line invoice generator
+  maintainers:
+    - 7rat13@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_05
+  srcname: invoice
+  visiblename: invoice
+  version: 0.1.0
+  origversion: null
+  status: newest
+  summary: Command line invoice generator
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: invoice
+  visiblename: invoice
+  version: 0.1.0
+  origversion: null
+  status: newest
+  summary: Command line invoice generator
+  maintainers:
+    - fallback-mnt-nix@repology
   licenses:
     - MIT
 - repo: nix_unstable
