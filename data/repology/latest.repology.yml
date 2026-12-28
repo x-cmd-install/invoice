@@ -164,3 +164,39 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
+- repo: vaur
+  srcname: invoice
+  binname: invoice
+  visiblename: invoice
+  version: 0.1.0
+  origversion: 0.1.0-1
+  status: newest
+  summary: Command line invoice generator
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: invoice-bin
+  binname: invoice-bin
+  visiblename: invoice-bin
+  version: 0.1.0
+  origversion: 0.1.0-1
+  status: newest
+  summary: Command line invoice generator
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: invoice-git
+  binname: invoice-git
+  visiblename: invoice-git
+  version: v0.1.0.r11.g0fb2e9d
+  origversion: v0.1.0.r11.g0fb2e9d-1
+  status: rolling
+  summary: Command line invoice generator
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - MIT
